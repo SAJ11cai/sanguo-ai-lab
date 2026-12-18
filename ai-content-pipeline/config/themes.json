@@ -1,0 +1,12 @@
+[
+  { "theme": "官渡之战", "chanceEffect": "moveTo", "fortuneEffect": "freeBuild" },
+  { "theme": "赤壁之战", "chanceEffect": "moveNearest", "fortuneEffect": "freeRedeem" },
+  { "theme": "夷陵之战", "chanceEffect": "moveBack", "fortuneEffect": "gain" },
+  { "theme": "五丈原", "chanceEffect": "repairs", "fortuneEffect": "gainRepairs" },
+  { "theme": "北伐", "chanceEffect": "lose", "fortuneEffect": "freeBuild" },
+  { "theme": "南征", "chanceEffect": "gain", "fortuneEffect": "freeRedeem" },
+  { "theme": "群雄割据", "chanceEffect": "goToJail", "fortuneEffect": "jailCard" },
+  { "theme": "三分天下", "chanceEffect": "goToStart", "fortuneEffect": "gain" },
+  { "theme": "归晋", "chanceEffect": "lose", "fortuneEffect": "moveNearest" },
+  { "theme": "朝堂", "chanceEffect": "repairs", "fortuneEffect": "freeBuild" }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "ch_t03_01",
+    "deck": "chance",
+    "title": "火烧连营",
+    "icon": "bolt",
+    "text": "陆逊乘风纵火，蜀军营寨接连被焚，你仓皇后退 4 步。",
+    "effect": {
+      "type": "moveBack",
+      "steps": 4
+    },
+    "humanReview": "pending"
+  },
+  {
+    "id": "fo_t03_01",
+    "deck": "fortune",
+    "title": "吴军夷陵奏凯",
+    "icon": "coin",
+    "text": "吴军大破蜀军于夷陵，凯旋受赏，你获得 1500 两。",
+    "effect": {
+      "type": "gain",
+      "amount": 1500
+    },
+    "humanReview": "pending"
+  }
+]

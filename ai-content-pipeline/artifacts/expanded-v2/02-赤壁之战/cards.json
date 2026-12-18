@@ -1,0 +1,25 @@
+[
+  {
+    "id": "ch_t02_01",
+    "deck": "chance",
+    "title": "火船直扑北岸",
+    "icon": "bolt",
+    "text": "借东南风放出火船，立即前往最近的主城并停留。",
+    "effect": {
+      "type": "moveNearest",
+      "tileType": "city"
+    },
+    "humanReview": "pending"
+  },
+  {
+    "id": "fo_t02_01",
+    "deck": "fortune",
+    "title": "趁火赎回营寨",
+    "icon": "key",
+    "text": "赤壁火起，曹军溃乱，趁机免费赎回 1 次。",
+    "effect": {
+      "type": "freeRedeem"
+    },
+    "humanReview": "pending"
+  }
+]

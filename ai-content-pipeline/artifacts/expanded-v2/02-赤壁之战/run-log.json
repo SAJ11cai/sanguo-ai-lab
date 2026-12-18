@@ -1,0 +1,134 @@
+{
+  "runId": "2026-12-18T09:23:00.155Z",
+  "theme": "赤壁之战",
+  "themeIndex": 2,
+  "startedAt": "2026-12-18T09:23:00.155Z",
+  "finishedAt": "2026-12-18T09:23:15.321Z",
+  "durationMs": 15166,
+  "config": {
+    "baseUrl": "https://ark.cn-beijing.volces.com/api/plan/v3",
+    "model": "deepseek-v4.1-flash",
+    "maxRetries": 3,
+    "maxAttempts": 4,
+    "callIntervalMs": 1000
+  },
+  "target": {
+    "theme": "赤壁之战",
+    "count": 2,
+    "decks": [
+      "chance",
+      "fortune"
+    ],
+    "deckEffects": {
+      "chance": "moveNearest",
+      "fortune": "freeRedeem"
+    }
+  },
+  "validationContext": {
+    "existingCardCount": 28,
+    "iconCount": 51,
+    "supportedEffectTypes": [
+      "gain",
+      "lose",
+      "jailCard",
+      "goToJail",
+      "goToStart",
+      "moveTo",
+      "moveNearest",
+      "moveBack",
+      "repairs",
+      "gainRepairs",
+      "freeRedeem",
+      "freeBuild"
+    ]
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "isRetry": false,
+      "startedAt": "2026-12-18T09:23:00.155Z",
+      "latencyMs": 14169,
+      "responseModel": "deepseek-v4-1-flash-261214",
+      "finishReason": "stop",
+      "usage": {
+        "completion_tokens": 2151,
+        "prompt_tokens": 1055,
+        "total_tokens": 3206,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1978
+        }
+      },
+      "rawOutput": "[\n  {\n    \"id\": \"ch_t02_01\",\n    \"deck\": \"chance\",\n    \"title\": \"火船直扑北岸\",\n    \"icon\": \"bolt\",\n    \"text\": \"借东南风放出火船，立即前往最近的主城并停留。\",\n    \"effect\": {\n      \"type\": \"moveNearest\",\n      \"tileType\": \"city\"\n    }\n  },\n  {\n    \"id\": \"fo_t02_01\",\n    \"deck\": \"fortune\",\n    \"title\": \"趁火赎回营寨\",\n    \"icon\": \"key\",\n    \"text\": \"赤壁火起，曹军溃乱，趁机免费赎回 1 次。\",\n    \"effect\": {\n      \"type\": \"freeRedeem\"\n    }\n  }\n]",
+      "parsed": [
+        {
+          "id": "ch_t02_01",
+          "deck": "chance",
+          "title": "火船直扑北岸",
+          "icon": "bolt",
+          "text": "借东南风放出火船，立即前往最近的主城并停留。",
+          "effect": {
+            "type": "moveNearest",
+            "tileType": "city"
+          }
+        },
+        {
+          "id": "fo_t02_01",
+          "deck": "fortune",
+          "title": "趁火赎回营寨",
+          "icon": "key",
+          "text": "赤壁火起，曹军溃乱，趁机免费赎回 1 次。",
+          "effect": {
+            "type": "freeRedeem"
+          }
+        }
+      ],
+      "valid": true,
+      "errors": [],
+      "errorTypes": [],
+      "status": "success"
+    }
+  ],
+  "result": {
+    "success": true,
+    "firstPass": true,
+    "totalAttempts": 1,
+    "retryCount": 0,
+    "retriesUsed": 0,
+    "errorTypes": [],
+    "tokenUsage": {
+      "promptTokens": 1055,
+      "completionTokens": 2151,
+      "totalTokens": 3206
+    },
+    "errors": [],
+    "cardsFile": "artifacts/expanded-v2/02-赤壁之战/cards.json",
+    "cards": [
+      {
+        "id": "ch_t02_01",
+        "deck": "chance",
+        "title": "火船直扑北岸",
+        "icon": "bolt",
+        "text": "借东南风放出火船，立即前往最近的主城并停留。",
+        "effect": {
+          "type": "moveNearest",
+          "tileType": "city"
+        },
+        "humanReview": "pending"
+      },
+      {
+        "id": "fo_t02_01",
+        "deck": "fortune",
+        "title": "趁火赎回营寨",
+        "icon": "key",
+        "text": "赤壁火起，曹军溃乱，趁机免费赎回 1 次。",
+        "effect": {
+          "type": "freeRedeem"
+        },
+        "humanReview": "pending"
+      }
+    ]
+  }
+}

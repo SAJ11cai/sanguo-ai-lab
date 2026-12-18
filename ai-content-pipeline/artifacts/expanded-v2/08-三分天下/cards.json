@@ -1,0 +1,25 @@
+[
+  {
+    "id": "ch_t08_01",
+    "deck": "chance",
+    "title": "诸侯罢兵回师",
+    "icon": "start",
+    "text": "三分天下未定，各路诸侯罢兵回师，你也随军退回起点，重新出发。",
+    "effect": {
+      "type": "goToStart"
+    },
+    "humanReview": "pending"
+  },
+  {
+    "id": "fo_t08_01",
+    "deck": "fortune",
+    "title": "荆襄屯田积谷",
+    "icon": "grain",
+    "text": "三分天下，你据守荆襄屯田积谷，秋收入仓，获得 800 两。",
+    "effect": {
+      "type": "gain",
+      "amount": 800
+    },
+    "humanReview": "pending"
+  }
+]

@@ -1,0 +1,25 @@
+[
+  {
+    "id": "ch_t06_01",
+    "deck": "chance",
+    "title": "截获南蛮粮车",
+    "icon": "grain",
+    "text": "南征途中截获敌军粮车，变卖粮草得银 1200 两。",
+    "effect": {
+      "type": "gain",
+      "amount": 1200
+    },
+    "humanReview": "pending"
+  },
+  {
+    "id": "fo_t06_01",
+    "deck": "fortune",
+    "title": "七擒孟获定南中",
+    "icon": "key",
+    "text": "南中归心，可免费赎回 1 处已抵押的营寨或主城，无需支付赎金。",
+    "effect": {
+      "type": "freeRedeem"
+    },
+    "humanReview": "pending"
+  }
+]

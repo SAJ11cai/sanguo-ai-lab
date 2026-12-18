@@ -1,0 +1,132 @@
+{
+  "runId": "2026-12-18T09:23:37.889Z",
+  "theme": "群雄割据",
+  "themeIndex": 7,
+  "startedAt": "2026-12-18T09:23:37.889Z",
+  "finishedAt": "2026-12-18T09:23:40.355Z",
+  "durationMs": 2466,
+  "config": {
+    "baseUrl": "https://ark.cn-beijing.volces.com/api/plan/v3",
+    "model": "deepseek-v4.1-flash",
+    "maxRetries": 3,
+    "maxAttempts": 4,
+    "callIntervalMs": 1000
+  },
+  "target": {
+    "theme": "群雄割据",
+    "count": 2,
+    "decks": [
+      "chance",
+      "fortune"
+    ],
+    "deckEffects": {
+      "chance": "goToJail",
+      "fortune": "jailCard"
+    }
+  },
+  "validationContext": {
+    "existingCardCount": 28,
+    "iconCount": 51,
+    "supportedEffectTypes": [
+      "gain",
+      "lose",
+      "jailCard",
+      "goToJail",
+      "goToStart",
+      "moveTo",
+      "moveNearest",
+      "moveBack",
+      "repairs",
+      "gainRepairs",
+      "freeRedeem",
+      "freeBuild"
+    ]
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "isRetry": false,
+      "startedAt": "2026-12-18T09:23:37.889Z",
+      "latencyMs": 1467,
+      "responseModel": "deepseek-v4-1-flash-261214",
+      "finishReason": "stop",
+      "usage": {
+        "completion_tokens": 140,
+        "prompt_tokens": 1035,
+        "total_tokens": 1175,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "rawOutput": "[{\"id\":\"ch_t07_01\",\"deck\":\"chance\",\"title\":\"私通敌营败露\",\"icon\":\"goToJail\",\"text\":\"你与诸侯暗通书信一事败露，被押入大牢，即刻前往牢狱并停驻。\",\"effect\":{\"type\":\"goToJail\"}},{\"id\":\"fo_t07_01\",\"deck\":\"fortune\",\"title\":\"义士劫牢相救\",\"icon\":\"key\",\"text\":\"旧部义士夜闯牢狱将你救出，获得 1 张出狱令，可凭此令免除一次入狱。\",\"effect\":{\"type\":\"jailCard\"}}]",
+      "parsed": [
+        {
+          "id": "ch_t07_01",
+          "deck": "chance",
+          "title": "私通敌营败露",
+          "icon": "goToJail",
+          "text": "你与诸侯暗通书信一事败露，被押入大牢，即刻前往牢狱并停驻。",
+          "effect": {
+            "type": "goToJail"
+          }
+        },
+        {
+          "id": "fo_t07_01",
+          "deck": "fortune",
+          "title": "义士劫牢相救",
+          "icon": "key",
+          "text": "旧部义士夜闯牢狱将你救出，获得 1 张出狱令，可凭此令免除一次入狱。",
+          "effect": {
+            "type": "jailCard"
+          }
+        }
+      ],
+      "valid": true,
+      "errors": [],
+      "errorTypes": [],
+      "status": "success"
+    }
+  ],
+  "result": {
+    "success": true,
+    "firstPass": true,
+    "totalAttempts": 1,
+    "retryCount": 0,
+    "retriesUsed": 0,
+    "errorTypes": [],
+    "tokenUsage": {
+      "promptTokens": 1035,
+      "completionTokens": 140,
+      "totalTokens": 1175
+    },
+    "errors": [],
+    "cardsFile": "artifacts/expanded-v2/07-群雄割据/cards.json",
+    "cards": [
+      {
+        "id": "ch_t07_01",
+        "deck": "chance",
+        "title": "私通敌营败露",
+        "icon": "goToJail",
+        "text": "你与诸侯暗通书信一事败露，被押入大牢，即刻前往牢狱并停驻。",
+        "effect": {
+          "type": "goToJail"
+        },
+        "humanReview": "pending"
+      },
+      {
+        "id": "fo_t07_01",
+        "deck": "fortune",
+        "title": "义士劫牢相救",
+        "icon": "key",
+        "text": "旧部义士夜闯牢狱将你救出，获得 1 张出狱令，可凭此令免除一次入狱。",
+        "effect": {
+          "type": "jailCard"
+        },
+        "humanReview": "pending"
+      }
+    ]
+  }
+}

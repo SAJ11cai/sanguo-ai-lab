@@ -1,0 +1,234 @@
+{
+  "generatedAt": "2026-12-18T09:23:56.875Z",
+  "outputDir": "artifacts/expanded-v2",
+  "durationMs": 60507,
+  "config": {
+    "baseUrl": "https://ark.cn-beijing.volces.com/api/plan/v3",
+    "model": "deepseek-v4.1-flash",
+    "maxRetries": 3,
+    "maxAttempts": 4,
+    "callIntervalMs": 1000
+  },
+  "totalThemes": 10,
+  "successCount": 10,
+  "firstPassCount": 10,
+  "totalAttempts": 10,
+  "totalRetries": 0,
+  "totalTokenUsage": {
+    "promptTokens": 10945,
+    "completionTokens": 7052,
+    "totalTokens": 17997
+  },
+  "themes": [
+    {
+      "index": 1,
+      "theme": "官渡之战",
+      "chanceEffect": "moveTo",
+      "fortuneEffect": "freeBuild",
+      "directory": "artifacts/expanded-v2/01-官渡之战",
+      "success": true,
+      "firstPass": true,
+      "attempts": 1,
+      "retries": 0,
+      "errorTypes": [],
+      "durationMs": 3776,
+      "tokenUsage": {
+        "promptTokens": 1308,
+        "completionTokens": 505,
+        "totalTokens": 1813
+      },
+      "cardsFile": "artifacts/expanded-v2/01-官渡之战/cards.json",
+      "runLogFile": "artifacts/expanded-v2/01-官渡之战/run-log.json",
+      "lastErrors": []
+    },
+    {
+      "index": 2,
+      "theme": "赤壁之战",
+      "chanceEffect": "moveNearest",
+      "fortuneEffect": "freeRedeem",
+      "directory": "artifacts/expanded-v2/02-赤壁之战",
+      "success": true,
+      "firstPass": true,
+      "attempts": 1,
+      "retries": 0,
+      "errorTypes": [],
+      "durationMs": 15166,
+      "tokenUsage": {
+        "promptTokens": 1055,
+        "completionTokens": 2151,
+        "totalTokens": 3206
+      },
+      "cardsFile": "artifacts/expanded-v2/02-赤壁之战/cards.json",
+      "runLogFile": "artifacts/expanded-v2/02-赤壁之战/run-log.json",
+      "lastErrors": []
+    },
+    {
+      "index": 3,
+      "theme": "夷陵之战",
+      "chanceEffect": "moveBack",
+      "fortuneEffect": "gain",
+      "directory": "artifacts/expanded-v2/03-夷陵之战",
+      "success": true,
+      "firstPass": true,
+      "attempts": 1,
+      "retries": 0,
+      "errorTypes": [],
+      "durationMs": 7604,
+      "tokenUsage": {
+        "promptTokens": 1047,
+        "completionTokens": 783,
+        "totalTokens": 1830
+      },
+      "cardsFile": "artifacts/expanded-v2/03-夷陵之战/cards.json",
+      "runLogFile": "artifacts/expanded-v2/03-夷陵之战/run-log.json",
+      "lastErrors": []
+    },
+    {
+      "index": 4,
+      "theme": "五丈原",
+      "chanceEffect": "repairs",
+      "fortuneEffect": "gainRepairs",
+      "directory": "artifacts/expanded-v2/04-五丈原",
+      "success": true,
+      "firstPass": true,
+      "attempts": 1,
+      "retries": 0,
+      "errorTypes": [],
+      "durationMs": 6628,
+      "tokenUsage": {
+        "promptTokens": 1138,
+        "completionTokens": 884,
+        "totalTokens": 2022
+      },
+      "cardsFile": "artifacts/expanded-v2/04-五丈原/cards.json",
+      "runLogFile": "artifacts/expanded-v2/04-五丈原/run-log.json",
+      "lastErrors": []
+    },
+    {
+      "index": 5,
+      "theme": "北伐",
+      "chanceEffect": "lose",
+      "fortuneEffect": "freeBuild",
+      "directory": "artifacts/expanded-v2/05-北伐",
+      "success": true,
+      "firstPass": true,
+      "attempts": 1,
+      "retries": 0,
+      "errorTypes": [],
+      "durationMs": 2274,
+      "tokenUsage": {
+        "promptTokens": 1079,
+        "completionTokens": 123,
+        "totalTokens": 1202
+      },
+      "cardsFile": "artifacts/expanded-v2/05-北伐/cards.json",
+      "runLogFile": "artifacts/expanded-v2/05-北伐/run-log.json",
+      "lastErrors": []
+    },
+    {
+      "index": 6,
+      "theme": "南征",
+      "chanceEffect": "gain",
+      "fortuneEffect": "freeRedeem",
+      "directory": "artifacts/expanded-v2/06-南征",
+      "success": true,
+      "firstPass": true,
+      "attempts": 1,
+      "retries": 0,
+      "errorTypes": [],
+      "durationMs": 6048,
+      "tokenUsage": {
+        "promptTokens": 1041,
+        "completionTokens": 778,
+        "totalTokens": 1819
+      },
+      "cardsFile": "artifacts/expanded-v2/06-南征/cards.json",
+      "runLogFile": "artifacts/expanded-v2/06-南征/run-log.json",
+      "lastErrors": []
+    },
+    {
+      "index": 7,
+      "theme": "群雄割据",
+      "chanceEffect": "goToJail",
+      "fortuneEffect": "jailCard",
+      "directory": "artifacts/expanded-v2/07-群雄割据",
+      "success": true,
+      "firstPass": true,
+      "attempts": 1,
+      "retries": 0,
+      "errorTypes": [],
+      "durationMs": 2466,
+      "tokenUsage": {
+        "promptTokens": 1035,
+        "completionTokens": 140,
+        "totalTokens": 1175
+      },
+      "cardsFile": "artifacts/expanded-v2/07-群雄割据/cards.json",
+      "runLogFile": "artifacts/expanded-v2/07-群雄割据/run-log.json",
+      "lastErrors": []
+    },
+    {
+      "index": 8,
+      "theme": "三分天下",
+      "chanceEffect": "goToStart",
+      "fortuneEffect": "gain",
+      "directory": "artifacts/expanded-v2/08-三分天下",
+      "success": true,
+      "firstPass": true,
+      "attempts": 1,
+      "retries": 0,
+      "errorTypes": [],
+      "durationMs": 6796,
+      "tokenUsage": {
+        "promptTokens": 1036,
+        "completionTokens": 646,
+        "totalTokens": 1682
+      },
+      "cardsFile": "artifacts/expanded-v2/08-三分天下/cards.json",
+      "runLogFile": "artifacts/expanded-v2/08-三分天下/run-log.json",
+      "lastErrors": []
+    },
+    {
+      "index": 9,
+      "theme": "归晋",
+      "chanceEffect": "lose",
+      "fortuneEffect": "moveNearest",
+      "directory": "artifacts/expanded-v2/09-归晋",
+      "success": true,
+      "firstPass": true,
+      "attempts": 1,
+      "retries": 0,
+      "errorTypes": [],
+      "durationMs": 4378,
+      "tokenUsage": {
+        "promptTokens": 1062,
+        "completionTokens": 468,
+        "totalTokens": 1530
+      },
+      "cardsFile": "artifacts/expanded-v2/09-归晋/cards.json",
+      "runLogFile": "artifacts/expanded-v2/09-归晋/run-log.json",
+      "lastErrors": []
+    },
+    {
+      "index": 10,
+      "theme": "朝堂",
+      "chanceEffect": "repairs",
+      "fortuneEffect": "freeBuild",
+      "directory": "artifacts/expanded-v2/10-朝堂",
+      "success": true,
+      "firstPass": true,
+      "attempts": 1,
+      "retries": 0,
+      "errorTypes": [],
+      "durationMs": 5338,
+      "tokenUsage": {
+        "promptTokens": 1144,
+        "completionTokens": 574,
+        "totalTokens": 1718
+      },
+      "cardsFile": "artifacts/expanded-v2/10-朝堂/cards.json",
+      "runLogFile": "artifacts/expanded-v2/10-朝堂/run-log.json",
+      "lastErrors": []
+    }
+  ]
+}

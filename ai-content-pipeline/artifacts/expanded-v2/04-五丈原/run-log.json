@@ -1,0 +1,140 @@
+{
+  "runId": "2026-12-18T09:23:22.932Z",
+  "theme": "五丈原",
+  "themeIndex": 4,
+  "startedAt": "2026-12-18T09:23:22.932Z",
+  "finishedAt": "2026-12-18T09:23:29.560Z",
+  "durationMs": 6628,
+  "config": {
+    "baseUrl": "https://ark.cn-beijing.volces.com/api/plan/v3",
+    "model": "deepseek-v4.1-flash",
+    "maxRetries": 3,
+    "maxAttempts": 4,
+    "callIntervalMs": 1000
+  },
+  "target": {
+    "theme": "五丈原",
+    "count": 2,
+    "decks": [
+      "chance",
+      "fortune"
+    ],
+    "deckEffects": {
+      "chance": "repairs",
+      "fortune": "gainRepairs"
+    }
+  },
+  "validationContext": {
+    "existingCardCount": 28,
+    "iconCount": 51,
+    "supportedEffectTypes": [
+      "gain",
+      "lose",
+      "jailCard",
+      "goToJail",
+      "goToStart",
+      "moveTo",
+      "moveNearest",
+      "moveBack",
+      "repairs",
+      "gainRepairs",
+      "freeRedeem",
+      "freeBuild"
+    ]
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "isRetry": false,
+      "startedAt": "2026-12-18T09:23:22.932Z",
+      "latencyMs": 5632,
+      "responseModel": "deepseek-v4-1-flash-261214",
+      "finishReason": "stop",
+      "usage": {
+        "completion_tokens": 884,
+        "prompt_tokens": 1138,
+        "total_tokens": 2022,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 666
+        }
+      },
+      "rawOutput": "[\n  {\n    \"id\": \"ch_t04_01\",\n    \"deck\": \"chance\",\n    \"title\": \"秋雨冲塌五丈原营垒\",\n    \"icon\": \"hammer\",\n    \"text\": \"每座营寨支付 400 两，每座主城支付 1200 两修缮费\",\n    \"effect\": { \"type\": \"repairs\", \"house\": 400, \"hotel\": 1200 }\n  },\n  {\n    \"id\": \"fo_t04_01\",\n    \"deck\": \"fortune\",\n    \"title\": \"屯田募得修缮资财\",\n    \"icon\": \"grain\",\n    \"text\": \"五丈原屯田丰收，各营垒纷纷解囊：每座营寨收取 300 两、每座主城收取 900 两，充作修缮资财。\",\n    \"effect\": { \"type\": \"gainRepairs\", \"house\": 300, \"hotel\": 900 }\n  }\n]",
+      "parsed": [
+        {
+          "id": "ch_t04_01",
+          "deck": "chance",
+          "title": "秋雨冲塌五丈原营垒",
+          "icon": "hammer",
+          "text": "每座营寨支付 400 两，每座主城支付 1200 两修缮费",
+          "effect": {
+            "type": "repairs",
+            "house": 400,
+            "hotel": 1200
+          }
+        },
+        {
+          "id": "fo_t04_01",
+          "deck": "fortune",
+          "title": "屯田募得修缮资财",
+          "icon": "grain",
+          "text": "五丈原屯田丰收，各营垒纷纷解囊：每座营寨收取 300 两、每座主城收取 900 两，充作修缮资财。",
+          "effect": {
+            "type": "gainRepairs",
+            "house": 300,
+            "hotel": 900
+          }
+        }
+      ],
+      "valid": true,
+      "errors": [],
+      "errorTypes": [],
+      "status": "success"
+    }
+  ],
+  "result": {
+    "success": true,
+    "firstPass": true,
+    "totalAttempts": 1,
+    "retryCount": 0,
+    "retriesUsed": 0,
+    "errorTypes": [],
+    "tokenUsage": {
+      "promptTokens": 1138,
+      "completionTokens": 884,
+      "totalTokens": 2022
+    },
+    "errors": [],
+    "cardsFile": "artifacts/expanded-v2/04-五丈原/cards.json",
+    "cards": [
+      {
+        "id": "ch_t04_01",
+        "deck": "chance",
+        "title": "秋雨冲塌五丈原营垒",
+        "icon": "hammer",
+        "text": "每座营寨支付 400 两，每座主城支付 1200 两修缮费",
+        "effect": {
+          "type": "repairs",
+          "house": 400,
+          "hotel": 1200
+        },
+        "humanReview": "pending"
+      },
+      {
+        "id": "fo_t04_01",
+        "deck": "fortune",
+        "title": "屯田募得修缮资财",
+        "icon": "grain",
+        "text": "五丈原屯田丰收，各营垒纷纷解囊：每座营寨收取 300 两、每座主城收取 900 两，充作修缮资财。",
+        "effect": {
+          "type": "gainRepairs",
+          "house": 300,
+          "hotel": 900
+        },
+        "humanReview": "pending"
+      }
+    ]
+  }
+}

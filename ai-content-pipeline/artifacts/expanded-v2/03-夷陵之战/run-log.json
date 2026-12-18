@@ -1,0 +1,136 @@
+{
+  "runId": "2026-12-18T09:23:15.323Z",
+  "theme": "夷陵之战",
+  "themeIndex": 3,
+  "startedAt": "2026-12-18T09:23:15.323Z",
+  "finishedAt": "2026-12-18T09:23:22.927Z",
+  "durationMs": 7604,
+  "config": {
+    "baseUrl": "https://ark.cn-beijing.volces.com/api/plan/v3",
+    "model": "deepseek-v4.1-flash",
+    "maxRetries": 3,
+    "maxAttempts": 4,
+    "callIntervalMs": 1000
+  },
+  "target": {
+    "theme": "夷陵之战",
+    "count": 2,
+    "decks": [
+      "chance",
+      "fortune"
+    ],
+    "deckEffects": {
+      "chance": "moveBack",
+      "fortune": "gain"
+    }
+  },
+  "validationContext": {
+    "existingCardCount": 28,
+    "iconCount": 51,
+    "supportedEffectTypes": [
+      "gain",
+      "lose",
+      "jailCard",
+      "goToJail",
+      "goToStart",
+      "moveTo",
+      "moveNearest",
+      "moveBack",
+      "repairs",
+      "gainRepairs",
+      "freeRedeem",
+      "freeBuild"
+    ]
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "isRetry": false,
+      "startedAt": "2026-12-18T09:23:15.323Z",
+      "latencyMs": 6605,
+      "responseModel": "deepseek-v4-1-flash-261214",
+      "finishReason": "stop",
+      "usage": {
+        "completion_tokens": 783,
+        "prompt_tokens": 1047,
+        "total_tokens": 1830,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 653
+        }
+      },
+      "rawOutput": "[\n  {\"id\":\"ch_t03_01\",\"deck\":\"chance\",\"title\":\"火烧连营\",\"icon\":\"bolt\",\"text\":\"陆逊乘风纵火，蜀军营寨接连被焚，你仓皇后退 4 步。\",\"effect\":{\"type\":\"moveBack\",\"steps\":4}},\n  {\"id\":\"fo_t03_01\",\"deck\":\"fortune\",\"title\":\"吴军夷陵奏凯\",\"icon\":\"coin\",\"text\":\"吴军大破蜀军于夷陵，凯旋受赏，你获得 1500 两。\",\"effect\":{\"type\":\"gain\",\"amount\":1500}}\n]",
+      "parsed": [
+        {
+          "id": "ch_t03_01",
+          "deck": "chance",
+          "title": "火烧连营",
+          "icon": "bolt",
+          "text": "陆逊乘风纵火，蜀军营寨接连被焚，你仓皇后退 4 步。",
+          "effect": {
+            "type": "moveBack",
+            "steps": 4
+          }
+        },
+        {
+          "id": "fo_t03_01",
+          "deck": "fortune",
+          "title": "吴军夷陵奏凯",
+          "icon": "coin",
+          "text": "吴军大破蜀军于夷陵，凯旋受赏，你获得 1500 两。",
+          "effect": {
+            "type": "gain",
+            "amount": 1500
+          }
+        }
+      ],
+      "valid": true,
+      "errors": [],
+      "errorTypes": [],
+      "status": "success"
+    }
+  ],
+  "result": {
+    "success": true,
+    "firstPass": true,
+    "totalAttempts": 1,
+    "retryCount": 0,
+    "retriesUsed": 0,
+    "errorTypes": [],
+    "tokenUsage": {
+      "promptTokens": 1047,
+      "completionTokens": 783,
+      "totalTokens": 1830
+    },
+    "errors": [],
+    "cardsFile": "artifacts/expanded-v2/03-夷陵之战/cards.json",
+    "cards": [
+      {
+        "id": "ch_t03_01",
+        "deck": "chance",
+        "title": "火烧连营",
+        "icon": "bolt",
+        "text": "陆逊乘风纵火，蜀军营寨接连被焚，你仓皇后退 4 步。",
+        "effect": {
+          "type": "moveBack",
+          "steps": 4
+        },
+        "humanReview": "pending"
+      },
+      {
+        "id": "fo_t03_01",
+        "deck": "fortune",
+        "title": "吴军夷陵奏凯",
+        "icon": "coin",
+        "text": "吴军大破蜀军于夷陵，凯旋受赏，你获得 1500 两。",
+        "effect": {
+          "type": "gain",
+          "amount": 1500
+        },
+        "humanReview": "pending"
+      }
+    ]
+  }
+}

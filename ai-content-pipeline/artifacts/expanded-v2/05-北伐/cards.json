@@ -1,0 +1,26 @@
+[
+  {
+    "id": "ch_t05_01",
+    "deck": "chance",
+    "title": "粮道遭袭",
+    "icon": "warning",
+    "text": "北伐粮道被敌军截断，军中辎重尽失，损失 1200 两。",
+    "effect": {
+      "type": "lose",
+      "amount": 1200
+    },
+    "humanReview": "pending"
+  },
+  {
+    "id": "fo_t05_01",
+    "deck": "fortune",
+    "title": "屯田安营",
+    "icon": "build",
+    "text": "免费筑起 1 座营寨（仅限可合法营建的封地）",
+    "effect": {
+      "type": "freeBuild",
+      "count": 1
+    },
+    "humanReview": "pending"
+  }
+]

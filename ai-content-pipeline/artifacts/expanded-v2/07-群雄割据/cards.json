@@ -1,0 +1,24 @@
+[
+  {
+    "id": "ch_t07_01",
+    "deck": "chance",
+    "title": "私通敌营败露",
+    "icon": "goToJail",
+    "text": "你与诸侯暗通书信一事败露，被押入大牢，即刻前往牢狱并停驻。",
+    "effect": {
+      "type": "goToJail"
+    },
+    "humanReview": "pending"
+  },
+  {
+    "id": "fo_t07_01",
+    "deck": "fortune",
+    "title": "义士劫牢相救",
+    "icon": "key",
+    "text": "旧部义士夜闯牢狱将你救出，获得 1 张出狱令，可凭此令免除一次入狱。",
+    "effect": {
+      "type": "jailCard"
+    },
+    "humanReview": "pending"
+  }
+]

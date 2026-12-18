@@ -1,0 +1,136 @@
+{
+  "runId": "2026-12-18T09:23:47.156Z",
+  "theme": "归晋",
+  "themeIndex": 9,
+  "startedAt": "2026-12-18T09:23:47.156Z",
+  "finishedAt": "2026-12-18T09:23:51.534Z",
+  "durationMs": 4378,
+  "config": {
+    "baseUrl": "https://ark.cn-beijing.volces.com/api/plan/v3",
+    "model": "deepseek-v4.1-flash",
+    "maxRetries": 3,
+    "maxAttempts": 4,
+    "callIntervalMs": 1000
+  },
+  "target": {
+    "theme": "归晋",
+    "count": 2,
+    "decks": [
+      "chance",
+      "fortune"
+    ],
+    "deckEffects": {
+      "chance": "lose",
+      "fortune": "moveNearest"
+    }
+  },
+  "validationContext": {
+    "existingCardCount": 28,
+    "iconCount": 51,
+    "supportedEffectTypes": [
+      "gain",
+      "lose",
+      "jailCard",
+      "goToJail",
+      "goToStart",
+      "moveTo",
+      "moveNearest",
+      "moveBack",
+      "repairs",
+      "gainRepairs",
+      "freeRedeem",
+      "freeBuild"
+    ]
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "isRetry": false,
+      "startedAt": "2026-12-18T09:23:47.156Z",
+      "latencyMs": 3379,
+      "responseModel": "deepseek-v4-1-flash-261214",
+      "finishReason": "stop",
+      "usage": {
+        "completion_tokens": 468,
+        "prompt_tokens": 1062,
+        "total_tokens": 1530,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 282
+        }
+      },
+      "rawOutput": "[\n  {\n    \"id\": \"ch_t09_01\",\n    \"deck\": \"chance\",\n    \"title\": \"王濬楼船破江\",\n    \"icon\": \"water\",\n    \"text\": \"晋军水师顺江而下，你仓促应战失利，损失 1500 两。\",\n    \"effect\": {\n      \"type\": \"lose\",\n      \"amount\": 1500\n    }\n  },\n  {\n    \"id\": \"fo_t09_01\",\n    \"deck\": \"fortune\",\n    \"title\": \"晋廷召你入朝\",\n    \"icon\": \"edict\",\n    \"text\": \"晋廷下诏召你入朝，立即前往最近的主城。\",\n    \"effect\": {\n      \"type\": \"moveNearest\",\n      \"tileType\": \"city\"\n    }\n  }\n]",
+      "parsed": [
+        {
+          "id": "ch_t09_01",
+          "deck": "chance",
+          "title": "王濬楼船破江",
+          "icon": "water",
+          "text": "晋军水师顺江而下，你仓促应战失利，损失 1500 两。",
+          "effect": {
+            "type": "lose",
+            "amount": 1500
+          }
+        },
+        {
+          "id": "fo_t09_01",
+          "deck": "fortune",
+          "title": "晋廷召你入朝",
+          "icon": "edict",
+          "text": "晋廷下诏召你入朝，立即前往最近的主城。",
+          "effect": {
+            "type": "moveNearest",
+            "tileType": "city"
+          }
+        }
+      ],
+      "valid": true,
+      "errors": [],
+      "errorTypes": [],
+      "status": "success"
+    }
+  ],
+  "result": {
+    "success": true,
+    "firstPass": true,
+    "totalAttempts": 1,
+    "retryCount": 0,
+    "retriesUsed": 0,
+    "errorTypes": [],
+    "tokenUsage": {
+      "promptTokens": 1062,
+      "completionTokens": 468,
+      "totalTokens": 1530
+    },
+    "errors": [],
+    "cardsFile": "artifacts/expanded-v2/09-归晋/cards.json",
+    "cards": [
+      {
+        "id": "ch_t09_01",
+        "deck": "chance",
+        "title": "王濬楼船破江",
+        "icon": "water",
+        "text": "晋军水师顺江而下，你仓促应战失利，损失 1500 两。",
+        "effect": {
+          "type": "lose",
+          "amount": 1500
+        },
+        "humanReview": "pending"
+      },
+      {
+        "id": "fo_t09_01",
+        "deck": "fortune",
+        "title": "晋廷召你入朝",
+        "icon": "edict",
+        "text": "晋廷下诏召你入朝，立即前往最近的主城。",
+        "effect": {
+          "type": "moveNearest",
+          "tileType": "city"
+        },
+        "humanReview": "pending"
+      }
+    ]
+  }
+}

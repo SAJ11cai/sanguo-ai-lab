@@ -1,0 +1,138 @@
+{
+  "runId": "2026-12-18T09:23:51.536Z",
+  "theme": "朝堂",
+  "themeIndex": 10,
+  "startedAt": "2026-12-18T09:23:51.536Z",
+  "finishedAt": "2026-12-18T09:23:56.874Z",
+  "durationMs": 5338,
+  "config": {
+    "baseUrl": "https://ark.cn-beijing.volces.com/api/plan/v3",
+    "model": "deepseek-v4.1-flash",
+    "maxRetries": 3,
+    "maxAttempts": 4,
+    "callIntervalMs": 1000
+  },
+  "target": {
+    "theme": "朝堂",
+    "count": 2,
+    "decks": [
+      "chance",
+      "fortune"
+    ],
+    "deckEffects": {
+      "chance": "repairs",
+      "fortune": "freeBuild"
+    }
+  },
+  "validationContext": {
+    "existingCardCount": 28,
+    "iconCount": 51,
+    "supportedEffectTypes": [
+      "gain",
+      "lose",
+      "jailCard",
+      "goToJail",
+      "goToStart",
+      "moveTo",
+      "moveNearest",
+      "moveBack",
+      "repairs",
+      "gainRepairs",
+      "freeRedeem",
+      "freeBuild"
+    ]
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "isRetry": false,
+      "startedAt": "2026-12-18T09:23:51.536Z",
+      "latencyMs": 4339,
+      "responseModel": "deepseek-v4-1-flash-261214",
+      "finishReason": "stop",
+      "usage": {
+        "completion_tokens": 574,
+        "prompt_tokens": 1144,
+        "total_tokens": 1718,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 441
+        }
+      },
+      "rawOutput": "[{\"id\":\"ch_t10_01\",\"deck\":\"chance\",\"title\":\"钦差巡边核账\",\"icon\":\"hammer\",\"text\":\"每座营寨支付 400 两，每座主城支付 1200 两修缮费\",\"effect\":{\"type\":\"repairs\",\"house\":400,\"hotel\":1200}},{\"id\":\"fo_t10_01\",\"deck\":\"fortune\",\"title\":\"廷议准建营寨\",\"icon\":\"edict\",\"text\":\"免费筑起 2 座营寨（仅限可合法营建的封地）\",\"effect\":{\"type\":\"freeBuild\",\"count\":2}}]",
+      "parsed": [
+        {
+          "id": "ch_t10_01",
+          "deck": "chance",
+          "title": "钦差巡边核账",
+          "icon": "hammer",
+          "text": "每座营寨支付 400 两，每座主城支付 1200 两修缮费",
+          "effect": {
+            "type": "repairs",
+            "house": 400,
+            "hotel": 1200
+          }
+        },
+        {
+          "id": "fo_t10_01",
+          "deck": "fortune",
+          "title": "廷议准建营寨",
+          "icon": "edict",
+          "text": "免费筑起 2 座营寨（仅限可合法营建的封地）",
+          "effect": {
+            "type": "freeBuild",
+            "count": 2
+          }
+        }
+      ],
+      "valid": true,
+      "errors": [],
+      "errorTypes": [],
+      "status": "success"
+    }
+  ],
+  "result": {
+    "success": true,
+    "firstPass": true,
+    "totalAttempts": 1,
+    "retryCount": 0,
+    "retriesUsed": 0,
+    "errorTypes": [],
+    "tokenUsage": {
+      "promptTokens": 1144,
+      "completionTokens": 574,
+      "totalTokens": 1718
+    },
+    "errors": [],
+    "cardsFile": "artifacts/expanded-v2/10-朝堂/cards.json",
+    "cards": [
+      {
+        "id": "ch_t10_01",
+        "deck": "chance",
+        "title": "钦差巡边核账",
+        "icon": "hammer",
+        "text": "每座营寨支付 400 两，每座主城支付 1200 两修缮费",
+        "effect": {
+          "type": "repairs",
+          "house": 400,
+          "hotel": 1200
+        },
+        "humanReview": "pending"
+      },
+      {
+        "id": "fo_t10_01",
+        "deck": "fortune",
+        "title": "廷议准建营寨",
+        "icon": "edict",
+        "text": "免费筑起 2 座营寨（仅限可合法营建的封地）",
+        "effect": {
+          "type": "freeBuild",
+          "count": 2
+        },
+        "humanReview": "pending"
+      }
+    ]
+  }
+}

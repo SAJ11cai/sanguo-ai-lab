@@ -1,0 +1,28 @@
+[
+  {
+    "id": "ch_t04_01",
+    "deck": "chance",
+    "title": "秋雨冲塌五丈原营垒",
+    "icon": "hammer",
+    "text": "每座营寨支付 400 两，每座主城支付 1200 两修缮费",
+    "effect": {
+      "type": "repairs",
+      "house": 400,
+      "hotel": 1200
+    },
+    "humanReview": "pending"
+  },
+  {
+    "id": "fo_t04_01",
+    "deck": "fortune",
+    "title": "屯田募得修缮资财",
+    "icon": "grain",
+    "text": "五丈原屯田丰收，各营垒纷纷解囊：每座营寨收取 300 两、每座主城收取 900 两，充作修缮资财。",
+    "effect": {
+      "type": "gainRepairs",
+      "house": 300,
+      "hotel": 900
+    },
+    "humanReview": "pending"
+  }
+]

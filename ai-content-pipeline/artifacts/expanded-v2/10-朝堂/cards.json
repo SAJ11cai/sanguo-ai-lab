@@ -1,0 +1,27 @@
+[
+  {
+    "id": "ch_t10_01",
+    "deck": "chance",
+    "title": "钦差巡边核账",
+    "icon": "hammer",
+    "text": "每座营寨支付 400 两，每座主城支付 1200 两修缮费",
+    "effect": {
+      "type": "repairs",
+      "house": 400,
+      "hotel": 1200
+    },
+    "humanReview": "pending"
+  },
+  {
+    "id": "fo_t10_01",
+    "deck": "fortune",
+    "title": "廷议准建营寨",
+    "icon": "edict",
+    "text": "免费筑起 2 座营寨（仅限可合法营建的封地）",
+    "effect": {
+      "type": "freeBuild",
+      "count": 2
+    },
+    "humanReview": "pending"
+  }
+]

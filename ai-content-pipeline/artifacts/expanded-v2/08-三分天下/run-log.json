@@ -1,0 +1,134 @@
+{
+  "runId": "2026-12-18T09:23:40.358Z",
+  "theme": "三分天下",
+  "themeIndex": 8,
+  "startedAt": "2026-12-18T09:23:40.358Z",
+  "finishedAt": "2026-12-18T09:23:47.154Z",
+  "durationMs": 6796,
+  "config": {
+    "baseUrl": "https://ark.cn-beijing.volces.com/api/plan/v3",
+    "model": "deepseek-v4.1-flash",
+    "maxRetries": 3,
+    "maxAttempts": 4,
+    "callIntervalMs": 1000
+  },
+  "target": {
+    "theme": "三分天下",
+    "count": 2,
+    "decks": [
+      "chance",
+      "fortune"
+    ],
+    "deckEffects": {
+      "chance": "goToStart",
+      "fortune": "gain"
+    }
+  },
+  "validationContext": {
+    "existingCardCount": 28,
+    "iconCount": 51,
+    "supportedEffectTypes": [
+      "gain",
+      "lose",
+      "jailCard",
+      "goToJail",
+      "goToStart",
+      "moveTo",
+      "moveNearest",
+      "moveBack",
+      "repairs",
+      "gainRepairs",
+      "freeRedeem",
+      "freeBuild"
+    ]
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "isRetry": false,
+      "startedAt": "2026-12-18T09:23:40.358Z",
+      "latencyMs": 5799,
+      "responseModel": "deepseek-v4-1-flash-261214",
+      "finishReason": "stop",
+      "usage": {
+        "completion_tokens": 646,
+        "prompt_tokens": 1036,
+        "total_tokens": 1682,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 520
+        }
+      },
+      "rawOutput": "[{\"id\":\"ch_t08_01\",\"deck\":\"chance\",\"title\":\"诸侯罢兵回师\",\"icon\":\"start\",\"text\":\"三分天下未定，各路诸侯罢兵回师，你也随军退回起点，重新出发。\",\"effect\":{\"type\":\"goToStart\"}},{\"id\":\"fo_t08_01\",\"deck\":\"fortune\",\"title\":\"荆襄屯田积谷\",\"icon\":\"grain\",\"text\":\"三分天下，你据守荆襄屯田积谷，秋收入仓，获得 800 两。\",\"effect\":{\"type\":\"gain\",\"amount\":800}}]",
+      "parsed": [
+        {
+          "id": "ch_t08_01",
+          "deck": "chance",
+          "title": "诸侯罢兵回师",
+          "icon": "start",
+          "text": "三分天下未定，各路诸侯罢兵回师，你也随军退回起点，重新出发。",
+          "effect": {
+            "type": "goToStart"
+          }
+        },
+        {
+          "id": "fo_t08_01",
+          "deck": "fortune",
+          "title": "荆襄屯田积谷",
+          "icon": "grain",
+          "text": "三分天下，你据守荆襄屯田积谷，秋收入仓，获得 800 两。",
+          "effect": {
+            "type": "gain",
+            "amount": 800
+          }
+        }
+      ],
+      "valid": true,
+      "errors": [],
+      "errorTypes": [],
+      "status": "success"
+    }
+  ],
+  "result": {
+    "success": true,
+    "firstPass": true,
+    "totalAttempts": 1,
+    "retryCount": 0,
+    "retriesUsed": 0,
+    "errorTypes": [],
+    "tokenUsage": {
+      "promptTokens": 1036,
+      "completionTokens": 646,
+      "totalTokens": 1682
+    },
+    "errors": [],
+    "cardsFile": "artifacts/expanded-v2/08-三分天下/cards.json",
+    "cards": [
+      {
+        "id": "ch_t08_01",
+        "deck": "chance",
+        "title": "诸侯罢兵回师",
+        "icon": "start",
+        "text": "三分天下未定，各路诸侯罢兵回师，你也随军退回起点，重新出发。",
+        "effect": {
+          "type": "goToStart"
+        },
+        "humanReview": "pending"
+      },
+      {
+        "id": "fo_t08_01",
+        "deck": "fortune",
+        "title": "荆襄屯田积谷",
+        "icon": "grain",
+        "text": "三分天下，你据守荆襄屯田积谷，秋收入仓，获得 800 两。",
+        "effect": {
+          "type": "gain",
+          "amount": 800
+        },
+        "humanReview": "pending"
+      }
+    ]
+  }
+}

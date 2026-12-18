@@ -1,0 +1,134 @@
+{
+  "runId": "2026-12-18T09:23:31.840Z",
+  "theme": "南征",
+  "themeIndex": 6,
+  "startedAt": "2026-12-18T09:23:31.840Z",
+  "finishedAt": "2026-12-18T09:23:37.888Z",
+  "durationMs": 6048,
+  "config": {
+    "baseUrl": "https://ark.cn-beijing.volces.com/api/plan/v3",
+    "model": "deepseek-v4.1-flash",
+    "maxRetries": 3,
+    "maxAttempts": 4,
+    "callIntervalMs": 1000
+  },
+  "target": {
+    "theme": "南征",
+    "count": 2,
+    "decks": [
+      "chance",
+      "fortune"
+    ],
+    "deckEffects": {
+      "chance": "gain",
+      "fortune": "freeRedeem"
+    }
+  },
+  "validationContext": {
+    "existingCardCount": 28,
+    "iconCount": 51,
+    "supportedEffectTypes": [
+      "gain",
+      "lose",
+      "jailCard",
+      "goToJail",
+      "goToStart",
+      "moveTo",
+      "moveNearest",
+      "moveBack",
+      "repairs",
+      "gainRepairs",
+      "freeRedeem",
+      "freeBuild"
+    ]
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "isRetry": false,
+      "startedAt": "2026-12-18T09:23:31.840Z",
+      "latencyMs": 5050,
+      "responseModel": "deepseek-v4-1-flash-261214",
+      "finishReason": "stop",
+      "usage": {
+        "completion_tokens": 778,
+        "prompt_tokens": 1041,
+        "total_tokens": 1819,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 591
+        }
+      },
+      "rawOutput": "[\n  {\n    \"id\": \"ch_t06_01\",\n    \"deck\": \"chance\",\n    \"title\": \"截获南蛮粮车\",\n    \"icon\": \"grain\",\n    \"text\": \"南征途中截获敌军粮车，变卖粮草得银 1200 两。\",\n    \"effect\": {\n      \"type\": \"gain\",\n      \"amount\": 1200\n    }\n  },\n  {\n    \"id\": \"fo_t06_01\",\n    \"deck\": \"fortune\",\n    \"title\": \"七擒孟获定南中\",\n    \"icon\": \"key\",\n    \"text\": \"南中归心，可免费赎回 1 处已抵押的营寨或主城，无需支付赎金。\",\n    \"effect\": {\n      \"type\": \"freeRedeem\"\n    }\n  }\n]",
+      "parsed": [
+        {
+          "id": "ch_t06_01",
+          "deck": "chance",
+          "title": "截获南蛮粮车",
+          "icon": "grain",
+          "text": "南征途中截获敌军粮车，变卖粮草得银 1200 两。",
+          "effect": {
+            "type": "gain",
+            "amount": 1200
+          }
+        },
+        {
+          "id": "fo_t06_01",
+          "deck": "fortune",
+          "title": "七擒孟获定南中",
+          "icon": "key",
+          "text": "南中归心，可免费赎回 1 处已抵押的营寨或主城，无需支付赎金。",
+          "effect": {
+            "type": "freeRedeem"
+          }
+        }
+      ],
+      "valid": true,
+      "errors": [],
+      "errorTypes": [],
+      "status": "success"
+    }
+  ],
+  "result": {
+    "success": true,
+    "firstPass": true,
+    "totalAttempts": 1,
+    "retryCount": 0,
+    "retriesUsed": 0,
+    "errorTypes": [],
+    "tokenUsage": {
+      "promptTokens": 1041,
+      "completionTokens": 778,
+      "totalTokens": 1819
+    },
+    "errors": [],
+    "cardsFile": "artifacts/expanded-v2/06-南征/cards.json",
+    "cards": [
+      {
+        "id": "ch_t06_01",
+        "deck": "chance",
+        "title": "截获南蛮粮车",
+        "icon": "grain",
+        "text": "南征途中截获敌军粮车，变卖粮草得银 1200 两。",
+        "effect": {
+          "type": "gain",
+          "amount": 1200
+        },
+        "humanReview": "pending"
+      },
+      {
+        "id": "fo_t06_01",
+        "deck": "fortune",
+        "title": "七擒孟获定南中",
+        "icon": "key",
+        "text": "南中归心，可免费赎回 1 处已抵押的营寨或主城，无需支付赎金。",
+        "effect": {
+          "type": "freeRedeem"
+        },
+        "humanReview": "pending"
+      }
+    ]
+  }
+}

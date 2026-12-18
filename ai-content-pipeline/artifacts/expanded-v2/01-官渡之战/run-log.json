@@ -1,0 +1,136 @@
+{
+  "runId": "2026-12-18T09:22:56.375Z",
+  "theme": "官渡之战",
+  "themeIndex": 1,
+  "startedAt": "2026-12-18T09:22:56.375Z",
+  "finishedAt": "2026-12-18T09:23:00.153Z",
+  "durationMs": 3776,
+  "config": {
+    "baseUrl": "https://ark.cn-beijing.volces.com/api/plan/v3",
+    "model": "deepseek-v4.1-flash",
+    "maxRetries": 3,
+    "maxAttempts": 4,
+    "callIntervalMs": 1000
+  },
+  "target": {
+    "theme": "官渡之战",
+    "count": 2,
+    "decks": [
+      "chance",
+      "fortune"
+    ],
+    "deckEffects": {
+      "chance": "moveTo",
+      "fortune": "freeBuild"
+    }
+  },
+  "validationContext": {
+    "existingCardCount": 28,
+    "iconCount": 51,
+    "supportedEffectTypes": [
+      "gain",
+      "lose",
+      "jailCard",
+      "goToJail",
+      "goToStart",
+      "moveTo",
+      "moveNearest",
+      "moveBack",
+      "repairs",
+      "gainRepairs",
+      "freeRedeem",
+      "freeBuild"
+    ]
+  },
+  "attempts": [
+    {
+      "attempt": 1,
+      "isRetry": false,
+      "startedAt": "2026-12-18T09:22:56.377Z",
+      "latencyMs": 3774,
+      "responseModel": "deepseek-v4-1-flash-261214",
+      "finishReason": "stop",
+      "usage": {
+        "completion_tokens": 505,
+        "prompt_tokens": 1308,
+        "total_tokens": 1813,
+        "prompt_tokens_details": {
+          "cached_tokens": 1280
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 358
+        }
+      },
+      "rawOutput": "[{\"id\":\"ch_t01_01\",\"deck\":\"chance\",\"title\":\"夜袭乌巢\",\"icon\":\"grain\",\"text\":\"曹操采纳许攸之计，亲率精骑衔枚夜袭乌巢，尽焚袁绍囤粮；你奉命前往官渡粮仓清点余粮，并现场查验转运路线。\",\"effect\":{\"type\":\"moveTo\",\"tile\":12}},{\"id\":\"fo_t01_01\",\"deck\":\"fortune\",\"title\":\"乘胜占据袁军旧垒\",\"icon\":\"build\",\"text\":\"免费筑起 2 座营寨（仅限可合法营建的封地）\",\"effect\":{\"type\":\"freeBuild\",\"count\":2}}]",
+      "parsed": [
+        {
+          "id": "ch_t01_01",
+          "deck": "chance",
+          "title": "夜袭乌巢",
+          "icon": "grain",
+          "text": "曹操采纳许攸之计，亲率精骑衔枚夜袭乌巢，尽焚袁绍囤粮；你奉命前往官渡粮仓清点余粮，并现场查验转运路线。",
+          "effect": {
+            "type": "moveTo",
+            "tile": 12
+          }
+        },
+        {
+          "id": "fo_t01_01",
+          "deck": "fortune",
+          "title": "乘胜占据袁军旧垒",
+          "icon": "build",
+          "text": "免费筑起 2 座营寨（仅限可合法营建的封地）",
+          "effect": {
+            "type": "freeBuild",
+            "count": 2
+          }
+        }
+      ],
+      "valid": true,
+      "errors": [],
+      "errorTypes": [],
+      "status": "success"
+    }
+  ],
+  "result": {
+    "success": true,
+    "firstPass": true,
+    "totalAttempts": 1,
+    "retryCount": 0,
+    "retriesUsed": 0,
+    "errorTypes": [],
+    "tokenUsage": {
+      "promptTokens": 1308,
+      "completionTokens": 505,
+      "totalTokens": 1813
+    },
+    "errors": [],
+    "cardsFile": "artifacts/expanded-v2/01-官渡之战/cards.json",
+    "cards": [
+      {
+        "id": "ch_t01_01",
+        "deck": "chance",
+        "title": "夜袭乌巢",
+        "icon": "grain",
+        "text": "曹操采纳许攸之计，亲率精骑衔枚夜袭乌巢，尽焚袁绍囤粮；你奉命前往官渡粮仓清点余粮，并现场查验转运路线。",
+        "effect": {
+          "type": "moveTo",
+          "tile": 12
+        },
+        "humanReview": "pending"
+      },
+      {
+        "id": "fo_t01_01",
+        "deck": "fortune",
+        "title": "乘胜占据袁军旧垒",
+        "icon": "build",
+        "text": "免费筑起 2 座营寨（仅限可合法营建的封地）",
+        "effect": {
+          "type": "freeBuild",
+          "count": 2
+        },
+        "humanReview": "pending"
+      }
+    ]
+  }
+}
